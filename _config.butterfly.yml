@@ -936,7 +936,7 @@ CDN:
   # local / jsdelivr / unpkg / cdnjs / custom
   internal_provider: local
   # 大陆访问 jsdelivr 不稳时可改 custom 并配下面的 custom_format
-  third_party_provider: jsdelivr
+  third_party_provider: local   # 改为本地自托管 source/pluginsSrc（jsdelivr 国内慢，图标字体加载不出来）
   version: true
   # custom_format: https://cdn.staticfile.net/${cdnjs_name}/${version}/${min_cdnjs_file}
   custom_format:
