@@ -73,7 +73,7 @@ disable_top_img: false
 default_top_img:
 
 # 首页 banner（美食类建议用暖色调、横向构图的大图）
-index_img:
+index_img: "https://cdn.hux6.com/pichot/images/2026/12/6515e97b53440c8ff36c2136dbf62bc4.webp"
 archive_img: /img/banner/archive.jpg
 tag_img: /img/banner/tag.jpg
 category_img: /img/banner/category.jpg
