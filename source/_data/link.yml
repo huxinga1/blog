@@ -1,0 +1,7 @@
+- class_name: 友情链接
+  class_desc: ''
+  link_list:
+  - name: 记录美好生活
+    link: https://hux6.com
+    avatar: https://api.iowen.cn/favicon/hux6.com.png
+    descr: ''
