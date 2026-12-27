@@ -342,8 +342,8 @@ wordcount:
   total_wordcount: true
 
 busuanzi:
-  site_uv: true
-  site_pv: true
+  site_uv: false
+  site_pv: false
   page_pv: true
   element_id:
     site_uv:
@@ -941,6 +941,7 @@ CDN:
   # custom_format: https://cdn.staticfile.net/${cdnjs_name}/${version}/${min_cdnjs_file}
   custom_format:
   option:
+    busuanzi: /pluginsSrc/busuanzi/busuanzi.pure.mini.js
     # fontawesome:
     # fancybox:
     # fancybox_css:
