@@ -3,17 +3,17 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: 猫叔的博客
-subtitle: ''
-description: ''
-keywords:
-author: 猫叔
-language: zh-CN
+title: "猫叔博客"
+subtitle: ""
+description: ""
+keywords: ""
+author: "猫叔"
+language: "zh-CN"
 timezone: 'Asia/Shanghai'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: https://blog.msmsj.cn
+url: "https://blog.msmsj.cn"
 permalink: :year/:month/:day/:title/
 permalink_defaults:
 pretty_urls:

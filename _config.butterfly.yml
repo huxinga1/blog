@@ -134,7 +134,7 @@ index_top_img_height:
 
 # 【美化】首页副标题打字机效果
 subtitle:
-  enable: true
+  enable: false
   effect: true
   typed_option:
   # 留空则只用下面的 sub；也可以填 1/2/3 接一言/诗词接口
@@ -241,10 +241,10 @@ aside:
       text: 订阅我
       link: /atom.xml
   card_announcement:
-    enable: true
+    enable: false
     content: 这里是猫叔美食记，菜谱、探店和厨房小技巧都在这里。
   card_recent_post:
-    enable: true
+    enable: false
     limit: 5
     sort: date
     sort_order:
@@ -255,12 +255,12 @@ aside:
     storage: 10
     avatar: true
   card_categories:
-    enable: true
+    enable: false
     limit: 8
     expand: none
     sort_order:
   card_tags:
-    enable: true
+    enable: false
     limit: 40
     # 【美化】标签彩色（按名称哈希取色，视觉更活泼）
     color: true
@@ -269,7 +269,7 @@ aside:
     order: 1
     sort_order:
   card_archives:
-    enable: true
+    enable: false
     type: monthly
     format: YYYY年MM月
     order: -1
@@ -281,7 +281,7 @@ aside:
     orderBy: 'date'
     order: -1
   card_webinfo:
-    enable: true
+    enable: false
     post_count: true
     last_push_date: true
     sort_order:
