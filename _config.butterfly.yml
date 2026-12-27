@@ -64,20 +64,20 @@ social:
 # --------------------------------------
 # 图片
 # --------------------------------------
-favicon: /img/favicon.png
+favicon: "/img/favicon.png"
 
 avatar:
-  img: /img/avatar.jpg
+  img: "/img/avatar.jpg"
   # 【美化】头像随鼠标转动
   effect: true
 
 disable_top_img: false
 
 # 没有单独设置 banner 的页面使用这张
-default_top_img: /img/banner/default.jpg
+default_top_img:
 
 # 首页 banner（美食类建议用暖色调、横向构图的大图）
-index_img: /img/banner/index.jpg
+index_img:
 archive_img: /img/banner/archive.jpg
 tag_img: /img/banner/tag.jpg
 category_img: /img/banner/category.jpg
@@ -144,10 +144,10 @@ subtitle:
   # 留空则只用下面的 sub；也可以填 1/2/3 接一言/诗词接口
   source: false
   sub:
-    - 好好吃饭，认真生活
-    - 一菜一饭，皆是人间烟火
-    - 记录猫叔的每一顿正经饭
-    - 厨房是家里最温暖的地方
+    - "好好吃饭，认真生活"
+    - "一菜一饭，皆是人间烟火"
+    - "记录猫叔的每一顿正经饭"
+    - "厨房是家里最温暖的地方"
 
 # 【美化】1 左图右文 / 2 右图左文 / 3 左右交替 / 4 上图下文
 #        5 信息覆盖在封面 / 6 瀑布流上图下文 / 7 瀑布流信息覆盖封面
