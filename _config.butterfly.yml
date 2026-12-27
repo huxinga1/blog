@@ -147,7 +147,7 @@ subtitle:
 
 # 【美化】1 左图右文 / 2 右图左文 / 3 左右交替 / 4 上图下文
 #        5 信息覆盖在封面 / 6 瀑布流上图下文 / 7 瀑布流信息覆盖封面
-index_layout: 3
+index_layout: 7
 
 # 【美化】2 = 有描述用描述，没有则自动摘要；图片多的站别用 3（会挤掉封面感）
 index_post_content:
@@ -213,7 +213,7 @@ footer:
   owner:
     enable: true
     # 改成你的建站年份
-    since: 2025
+    since: 2026
   copyright:
     enable: true
     version: true
