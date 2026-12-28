@@ -67,7 +67,7 @@ favicon: "/img/favicon.png"
 avatar:
   img: "/img/avatar.jpg"
   # 【美化】头像随鼠标转动
-  effect: true
+  effect: false
 
 disable_top_img: false
 
@@ -243,10 +243,10 @@ aside:
       text: 订阅我
       link: /atom.xml
   card_announcement:
-    enable: false
+    enable: true
     content: 这里是猫叔美食记，菜谱、探店和厨房小技巧都在这里。
   card_recent_post:
-    enable: false
+    enable: true
     limit: 5
     sort: date
     sort_order:
@@ -257,12 +257,12 @@ aside:
     storage: 10
     avatar: true
   card_categories:
-    enable: false
+    enable: true
     limit: 8
     expand: none
     sort_order:
   card_tags:
-    enable: false
+    enable: true
     limit: 40
     # 【美化】标签彩色（按名称哈希取色，视觉更活泼）
     color: true
@@ -271,7 +271,7 @@ aside:
     order: 1
     sort_order:
   card_archives:
-    enable: false
+    enable: true
     type: monthly
     format: YYYY年MM月
     order: -1
@@ -283,7 +283,7 @@ aside:
     orderBy: 'date'
     order: -1
   card_webinfo:
-    enable: false
+    enable: true
     post_count: true
     last_push_date: true
     sort_order:
