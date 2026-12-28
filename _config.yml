@@ -67,7 +67,12 @@ index_generator:
 # Category & Tag
 default_category: uncategorized
 category_map:
+  随笔: "essay"
+  日常: "daily"
 tag_map:
+  生活: "life"
+  摄影: "photo"
+  随笔: "notes"
 
 # Metadata elements
 ## https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta
