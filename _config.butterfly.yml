@@ -29,8 +29,8 @@ menu:
   首页: / || fas fa-home
   归档: /archives/ || fas fa-archive
   "分类||fas fa-folder-open":
-    随笔: https://blog.msmsj.cn/categories/%E9%9A%8F%E7%AC%94/ || fas fa-book
-    日常: https://blog.msmsj.cn/categories/%E6%97%A5%E5%B8%B8/ || fas fa-lightbulb
+    随笔: https://blog.msmsj.cn/categories/essay/ || fas fa-book
+    日常: https://blog.msmsj.cn/categories/daily/ || fas fa-lightbulb
   标签: /tags/ || fas fa-tags
   友链: /link/ || fas fa-link
   关于: /about/ || fas fa-user
