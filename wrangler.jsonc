@@ -11,7 +11,7 @@
   },
   "routes": [
     {
-      "pattern": "blog.hux6.com",
+      "pattern": "blog.hxll.qzz.io",
       "custom_domain": true
     }
   ]
