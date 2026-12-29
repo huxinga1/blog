@@ -8,7 +8,7 @@ language: "zh-CN"
 timezone: Asia/Shanghai
 
 # URL
-url: "https://blog.hxll.qzz.io/"
+url: "https://blog.hux6.com"
 root: /
 permalink: :year/:month/:day/:title/
 permalink_defaults:
