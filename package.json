@@ -2,7 +2,7 @@
   "name": "hexo-blog",
   "version": "1.0.0",
   "private": true,
-  "description": "Hexo blog deployed by Aliyun ESA Pages",
+  "description": "Hexo blog deployed by Cloudflare Workers",
   "scripts": {
     "build": "hexo generate",
     "clean": "hexo clean",

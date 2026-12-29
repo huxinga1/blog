@@ -1,9 +1,6 @@
 ---
 title: 关于
-date: 2026-12-26 00:00:00
+date: 2026-12-29 14:18:45
 ---
 
-这里是「猫叔的博客」，用于记录生活与工作。
-
-- 博客基于 [Hexo](https://hexo.io/) + [Butterfly](https://butterfly.js.org/) 主题
-- 托管在阿里云 ESA Pages
+这里是关于页面。
