@@ -561,7 +561,7 @@ mask:
 
 # 【美化】加载动画
 preloader:
-  enable: true
+  enable: false
   # 1 全屏加载动画 / 2 pace 进度条
   source: 1
   pace_css_url:
