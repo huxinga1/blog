@@ -2,5 +2,5 @@
 hexo.extend.injector.register('body_end', `
 <div id="hexomgr-comments"></div>
 <script>window.HEXOMGR_COMMENTS_API = "https://comment.msmsj.cn";</script>
-<script src="https://comment.msmsj.cn/comment.js?v=2.6.1" defer></script>
+<script src="https://comment.msmsj.cn/comment.js?v=2.7.4" defer></script>
 `, 'post');
