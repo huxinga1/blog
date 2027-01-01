@@ -1,16 +1,13 @@
 // 由 hexocf 自动生成；在 hexocf「部署设置 → Cloudflare Workers」里修改配置后会重新生成
 {
   "name": "hexo-blog",
+  "main": "worker.js",
   "compatibility_date": "2026-12-28",
   "workers_dev": true,
+  "preview_urls": false,
   "assets": {
     "directory": "./public",
+    "binding": "ASSETS",
     "not_found_handling": "404-page"
-  },
-  "routes": [
-    {
-      "pattern": "blog.hux6.com",
-      "custom_domain": true
-    }
-  ]
+  }
 }

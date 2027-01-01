@@ -18,7 +18,7 @@
 # --------------------------------------
 nav:
   # 【美化】导航栏 logo，建议 60x60 左右透明 PNG
-  logo: /img/logo.png
+  logo: /images/202612/20261230-094754-logo.png
   display_title: true
   display_post_title: true
   # 【美化】导航栏吸顶（配合 inject 里的毛玻璃效果）
@@ -29,8 +29,9 @@ menu:
   首页: / || fas fa-home
   归档: /archives/ || fas fa-archive
   "分类||fas fa-folder-open":
-    随笔: https://blog.msmsj.cn/categories/essay/ || fas fa-book
-    日常: https://blog.msmsj.cn/categories/daily/ || fas fa-lightbulb
+    随笔: /categories/dnnimg/ || fas fa-book
+    日常: /categories/uzxjyt/ || fas fa-lightbulb
+    生活: /categories/djqnmh/ || fas fa-music
   标签: /tags/ || fas fa-tags
   友链: /link/ || fas fa-link
   关于: /about/ || fas fa-user
@@ -39,7 +40,7 @@ menu:
 # --------------------------------------
 code_blocks:
   # 【美化】darker / pale night / light / ocean / false
-  theme: darker
+  theme: "pale night"
   # 【美化】带窗口红黄绿三点
   macStyle: true
   height_limit: false
@@ -62,10 +63,10 @@ social:
 # --------------------------------------
 # 图片
 # --------------------------------------
-favicon: "/img/favicon.png"
+favicon: "/images/202612/20261230-094754-favicon.png"
 
 avatar:
-  img: "/img/avatar.jpg"
+  img: "/images/202612/20261230-094754-avatar.jpg"
   # 【美化】头像随鼠标转动
   effect: false
 
@@ -76,9 +77,9 @@ default_top_img:
 
 # 首页 banner（美食类建议用暖色调、横向构图的大图）
 index_img: "https://cdn.hux6.com/pichot/images/2026/12/6515e97b53440c8ff36c2136dbf62bc4.webp"
-archive_img: /img/banner/archive.jpg
-tag_img: /img/banner/tag.jpg
-category_img: /img/banner/category.jpg
+archive_img: /images/202612/20261230-094754-index.jpg
+tag_img: /images/202612/20261230-094754-tag.jpg
+category_img: /images/202612/20261230-094754-category.jpg
 
 tag_per_img:
 #  - 川菜: /img/banner/tag-sichuan.jpg
@@ -136,7 +137,7 @@ index_top_img_height:
 
 # 【美化】首页副标题打字机效果
 subtitle:
-  enable: true
+  enable: false
   effect: true
   typed_option:
   # 留空则只用下面的 sub；也可以填 1/2/3 接一言/诗词接口
@@ -149,7 +150,7 @@ subtitle:
 
 # 【美化】1 左图右文 / 2 右图左文 / 3 左右交替 / 4 上图下文
 #        5 信息覆盖在封面 / 6 瀑布流上图下文 / 7 瀑布流信息覆盖封面
-index_layout: 3
+index_layout: 2
 
 # 【美化】2 = 有描述用描述，没有则自动摘要；图片多的站别用 3（会挤掉封面感）
 index_post_content:
@@ -215,7 +216,7 @@ footer:
   owner:
     enable: true
     # 改成你的建站年份
-    since: 2026
+    since: 2022
   copyright:
     enable: true
     version: true
@@ -288,7 +289,7 @@ aside:
     last_push_date: true
     sort_order:
     # 站点运行时间，格式 月/日/年 时:分:秒
-    runtime_date: 01/01/2015 00:00:00
+    runtime_date: "08/01/2022 00:00:00"
 
 rightside_bottom:
 
@@ -936,14 +937,14 @@ inject:
 # --------------------------------------
 CDN:
   # local / jsdelivr / unpkg / cdnjs / custom
-  internal_provider: local
+  internal_provider: "local"
   # 大陆访问 jsdelivr 不稳时可改 custom 并配下面的 custom_format
-  third_party_provider: local   # 改为本地自托管 source/pluginsSrc（jsdelivr 国内慢，图标字体加载不出来）
+  third_party_provider: "local"
   version: true
   # custom_format: https://cdn.staticfile.net/${cdnjs_name}/${version}/${min_cdnjs_file}
   custom_format:
   option:
-    busuanzi: /pluginsSrc/busuanzi/busuanzi.pure.mini.js
+    busuanzi: "/pluginsSrc/busuanzi/busuanzi.pure.mini.js"
     # fontawesome:
     # fancybox:
     # fancybox_css:
